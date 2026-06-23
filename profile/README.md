@@ -29,6 +29,7 @@ IndexMesh is not a generic SEO agency, social media posting service, backlink sc
 | `ai-conversation` | Conversation Builder comment generation agents | Private |
 | `docs` | Product, architecture, business, and operations source of truth | Private |
 | `xeo-engine` | Search experience optimization engine workspace | Private |
+| `indexmesh-wordpress` | WordPress plugin for AI visibility infrastructure: robots governance, llms.txt, schema readiness, SEO-provider compatibility, and Mesh AI connection points | Private |
 
 ## Architecture Principles
 
