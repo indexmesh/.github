@@ -1,48 +1,33 @@
 # IndexMesh
 
-IndexMesh is a unified brand discoverability and engagement platform for AI tools, SaaS startups, micro-SaaS founders, and founder-led brands.
+**A brand visibility and discoverability platform for founders building something new.**
 
-Most brands launch with a website and scattered profiles. IndexMesh helps turn that public footprint into a connected, verifiable visibility system across search, AI answer engines, social platforms, launch communities, developer ecosystems, and authority surfaces.
+AI systems look for agreement: do several unrelated sources say the same thing about you? Most of that work happens off your own website. IndexMesh helps founders and small teams turn fragmented presence into connected, verifiable visibility across search, AI and the platforms their buyers actually check.
 
-## What We Build
+IndexMesh is software, not an agency. We do not run campaigns, pitch journalists or work on retainer, and we do not promise rankings or AI citations.
 
-IndexMesh is brand visibility infrastructure. The platform is built around five pillars:
+## What is available
 
-- Entity Foundation: consistent brand identity, descriptions, schema, and sameAs links across public surfaces
-- Platform Footprint: structured platform selection based on product type, audience, market, and content capability
-- Content Mesh: platform-native content where each surface carries a different part of the story
-- Engagement Layer: context-aware comment generation and community participation through Conversation Builder
-- Visibility Measurement: Index Mesh Score, before and after reporting, and technical discoverability checks
+**[IndexMesh for WordPress](https://wordpress.org/plugins/indexmesh/)** is live, free and needs no account. It works alongside Yoast SEO, Rank Math, All in One SEO and SEOPress, and covers three things:
 
-IndexMesh is not a generic SEO agency, social media posting service, backlink scheme, or ranking guarantee. It measures and improves visibility infrastructure, not vanity metrics.
+- **AI crawler controls:** allow or block AI crawlers per group, with a robots.txt preview
+- **llms.txt publishing:** a guided, curated file that never overwrites one it did not create without your confirmation
+- **Organization and author schema:** deepens what your SEO plugin already publishes, and stops when it cannot tell who owns the graph
 
-## Repositories
+It sends no data to IndexMesh. Setup guide and features: [indexmesh.ai/wordpress-plugin](https://indexmesh.ai/wordpress-plugin/).
 
-| Repository | Purpose | Status |
-|---|---|---|
-| `platform` | Umbrella repo for submodules, Docker Compose, and local development | Private |
-| `frontend` | Static marketing site for `indexmesh.ai` and `indexmesh.in` | Private |
-| `app` | Client dashboard for `app.indexmesh.ai` | Private |
-| `api` | FastAPI backend for auth, brands, credits, sprints, approvals, reports, and AI orchestration | Private |
-| `ai-indexmesh` | LangGraph content mesh agents | Private |
-| `ai-genxeo` | GenXEO SEO/AEO analysis engine | Private |
-| `ai-conversation` | Conversation Builder comment generation agents | Private |
-| `docs` | Product, architecture, business, and operations source of truth | Private |
-| `xeo-engine` | Search experience optimization engine workspace | Private |
-| `indexmesh-wordpress` | WordPress plugin for AI visibility infrastructure: robots governance, llms.txt, schema readiness, SEO-provider compatibility, and Mesh AI connection points | Private |
+**Mesh AI** is in build. There is no launch date yet.
 
-## Architecture Principles
+## Learn more
 
-- The API is the only public backend entry point.
-- AI services are internal-only and stateless.
-- Business logic lives in the API.
-- Secrets come from environment variables only.
-- Product and architecture decisions are documented before implementation.
+- [Brand visibility](https://indexmesh.ai/brand-visibility/) and [AI crawlers](https://indexmesh.ai/ai-crawlers/): the evidence and the reference tables
+- [Does llms.txt work?](https://indexmesh.ai/llms-txt/)
+- [Fix duplicate schema on WordPress](https://indexmesh.ai/fix-duplicate-schema-wordpress/)
 
-## Current Phase
+## Who is behind it
 
-IndexMesh is in pre-launch validation. Manual pilots come before automation so the software reflects a proven delivery workflow.
+Founded by **Xavier Emerson** (Co-Founder & CEO) and **Leenat Rose** (Co-Founder & Head of People and Operations), in partnership with Steve Soto. Member of NVIDIA Inception. More on the [About page](https://indexmesh.ai/about/).
 
-Primary domain: [indexmesh.ai](https://indexmesh.ai)
+## Contact
 
-Founder: Xavier P J, also known as Xavier Emerson
+[indexmesh.ai](https://indexmesh.ai) · [LinkedIn](https://www.linkedin.com/company/indexmesh/) · hello@indexmesh.ai
